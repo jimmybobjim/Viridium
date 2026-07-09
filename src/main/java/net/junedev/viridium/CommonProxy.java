@@ -4,6 +4,7 @@ import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.event.FMLServerStartingEvent;
+import net.junedev.viridium.registry.worldgen.ViridiumWorldType;
 
 public class CommonProxy {
 
@@ -14,6 +15,8 @@ public class CommonProxy {
 
         Viridium.LOGGER.info(Config.greeting);
         Viridium.LOGGER.info("I am Viridium at version " + Tags.VERSION);
+
+        ViridiumWorldType.init();
     }
 
     // load "Do your mod setup. Build whatever data structures you care about. Register recipes." (Remove if not needed)
